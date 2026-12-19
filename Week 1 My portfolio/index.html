@@ -6,22 +6,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header Section -->
-    <header>
-        <h1>Name</h1>
-        <p>Computer Engineering Student | Aspiring Software Developer</p>
+    <header class="header">
+    <h1>Name</h1>
+    <p>Computer Engineering Student | Aspiring Software Developer</p>
+    <button id="themeButton">Dark Mode</button>
     </header>
 
     <!-- Navigation Menu -->
-    <nav>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#contact">Contact</a>
+    <nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
     </nav>
 
     <hr>
@@ -65,62 +67,43 @@
     <section id="projects">
         <h2>My Projects</h2>
 
-        <article>
-            <h3>Project 1: CampusConnect</h3>
-            <p>
-                A student-focused platform designed to connect
-                students and provide useful campus information.
-            </p>
+        <div class="project-container">
+
+        <article class="project-card">
+            <h3>CampusConnect</h3>
+            <p>A platform designed to connect students
+            and provide useful campus information.</p>
         </article>
 
-        <article>
-            <h3>Project 2: ScamShield AI</h3>
-            <p>
-                A beginner-friendly scam detection project that
-                helps users identify potentially suspicious text
-                and URLs.
-            </p>
+        <article class="project-card">
+            <h3>ScamShield AI</h3>
+            <p>A project that helps identify potentially
+            suspicious text and URLs.</p>
         </article>
 
-        <article>
-            <h3>Project 3: Personal Portfolio</h3>
-            <p>
-                A personal website created using HTML to showcase
-                my introduction, skills, projects, and contact details.
-            </p>
+        <article class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A website showcasing my skills,
+            projects and introduction.</p>
         </article>
 
-    </section>
+    </div>
+</section>
 
     <hr>
 
     <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+    <form id="contactForm">
+    <input type="text" placeholder="Enter your name">
 
-        <form action="#" method="post">
+    <input type="email" id="email" placeholder="Enter your email">
 
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your name" required>
-            <br><br>
+    <p id="emailError"></p>
 
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
-            <br><br>
+    <textarea placeholder="Enter your message"></textarea>
 
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message"
-                      rows="5" cols="30"
-                      placeholder="Write your message here"
-                      required></textarea>
-            <br><br>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-    </section>
+    <button type="submit">Send Message</button>
+</form>
 
     <hr>
 
@@ -129,6 +112,7 @@
         <p>&copy; Name. All Rights Reserved.</p>
         <p>Thank you for visiting my portfolio!</p>
     </footer>
-
+    <button id="topButton">Back to Top</button>
+<script src="script.js"></script>
 </body>
 </html>
