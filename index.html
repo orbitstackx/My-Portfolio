@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+    <h1>Name</h1>
+    <p>Computer Engineering Student | Aspiring Software Developer</p>
+    <button id="themeButton">Dark Mode</button>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <img src="https://via.placeholder.com/150"
+             alt="Profile placeholder image"
+             width="150">
+
+        <p>
+            Hello! I am Name, a Computer Engineering student
+            interested in software development, web development,
+            and problem-solving.
+
+            I enjoy learning new technologies and building projects
+            that help me improve my programming skills.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Java</li>
+            <li>Python (Basic)</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+        <article class="project-card">
+            <h3>CampusConnect</h3>
+            <p>A platform designed to connect students
+            and provide useful campus information.</p>
+        </article>
+
+        <article class="project-card">
+            <h3>ScamShield AI</h3>
+            <p>A project that helps identify potentially
+            suspicious text and URLs.</p>
+        </article>
+
+        <article class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A website showcasing my skills,
+            projects and introduction.</p>
+        </article>
+
+    </div>
+</section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <form id="contactForm">
+    <input type="text" placeholder="Enter your name">
+
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <p id="emailError"></p>
+
+    <textarea placeholder="Enter your message"></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; Name. All Rights Reserved.</p>
+        <p>Thank you for visiting my portfolio!</p>
+    </footer>
+    <button id="topButton">Back to Top</button>
+<script src="script.js"></script>
+</body>
+</html>
